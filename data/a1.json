@@ -1,0 +1,32 @@
+{
+ "abi": 1,
+ "enc": 1,
+ "ver": "0.3.0",
+ "app": "",
+ "packs": [
+  {
+   "n": "base",
+   "h": "74217439aedabbbe1d892ef58aab61e1",
+   "s": 84768935,
+   "u": "https://github.com/kinphw/surgeryking-web/releases/download/data/a1_base_74217439aedabbbe1d892ef58aab61e1.bin"
+  },
+  {
+   "n": "music",
+   "h": "4037b58672ff8e37d7e5ede9eda016f0",
+   "s": 7541991,
+   "u": "https://github.com/kinphw/surgeryking-web/releases/download/data/a1_music_4037b58672ff8e37d7e5ede9eda016f0.bin"
+  },
+  {
+   "n": "or",
+   "h": "54574218a087f607f39d9a55478082c8",
+   "s": 20868417,
+   "u": "https://github.com/kinphw/surgeryking-web/releases/download/data/a1_or_54574218a087f607f39d9a55478082c8.bin"
+  },
+  {
+   "n": "story1",
+   "h": "89c3f61703d5235c6cc0da0a17e0a425",
+   "s": 63719797,
+   "u": "https://github.com/kinphw/surgeryking-web/releases/download/data/a1_story1_89c3f61703d5235c6cc0da0a17e0a425.bin"
+  }
+ ]
+}
